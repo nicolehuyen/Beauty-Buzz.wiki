@@ -1,4 +1,4 @@
-## Users
+# Users
 
 ### Sign Up
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
@@ -26,7 +26,7 @@
   * While on any page of the site:
     * I can log out of my account and be redirected to the home page.
 
-## First Feature: Products 
+# First Feature: Products 
 
 ### Create Makeup Products 
 * As a logged-in user, I want to be able to post a new makeup product.
@@ -53,7 +53,7 @@
   * When I'm on the delete modal:
     * I can click 'Delete' to permanently delete a makeup product that I have posted. 
 
-## Second Feature: Reviews
+# Second Feature: Reviews
 
 ### Create Reviews
 * As a logged-in user, I want to be able to post a review on makeup products. 
