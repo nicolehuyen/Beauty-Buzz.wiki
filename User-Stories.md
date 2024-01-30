@@ -31,7 +31,7 @@
 ### Create Makeup Products 
 * As a logged-in user, I want to be able to post a new makeup product.
   * When I'm on the `/products/new` page: 
-    * I can create a post including my product's name, picture, price, and description. 
+    * I can create a post including my product's name, picture, price, description, and category. 
     * I would like the form to tell me which input fields are required. 
 
 ### View Makeup Products
