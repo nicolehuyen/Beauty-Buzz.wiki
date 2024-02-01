@@ -35,7 +35,7 @@
 `PUT /api/products/:id/edit`
 * Edits a makeup product
 
-`DELETE /api/products/:id/delete`
+`DELETE /api/products/:id`
 * Deletes a makeup product 
 
 ### Review
@@ -49,5 +49,5 @@
 `PUT /api/products/:id/reviews/:id/edit`
 * Edits a review
 
-`DELETE /api/products/:id/reviews/:id/delete`
+`DELETE /api/products/:id/reviews/:id`
 * Deletes a review
