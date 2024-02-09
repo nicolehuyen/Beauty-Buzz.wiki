@@ -4,6 +4,14 @@
 
 # Backend Routes
 
+### User
+
+`GET /api/users/`
+* Returns all users
+
+`GET /api/users/:id`
+* Returns a user
+
 ### Session
 
 `GET /api/auth/`
@@ -20,11 +28,14 @@
 
 ### Product
 
-`GET /api/products`
+`GET /api/products/`
 * Returns all the makeup products
 
 `GET /api/products/:id`
 * Returns one makeup product
+
+`GET /api/products/category/:cate`
+* Returns all the products in a specific category
 
 `GET /api/products/manage`
 * Returns all the makeup products that the user owns
@@ -43,10 +54,10 @@
 `GET /api/products/:id/reviews`
 * Returns all of the product's reviews
 
-`POST /api/products/:id/reviews/new`
+`POST /api/products/:id/reviews`
 * Creates a new review
 
-`PUT /api/products/:id/reviews/:id/edit`
+`PUT /api/products/:id/reviews/:id`
 * Edits a review
 
 `DELETE /api/products/:id/reviews/:id`
