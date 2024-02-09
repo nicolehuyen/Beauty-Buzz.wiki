@@ -57,8 +57,8 @@
 `POST /api/products/:id/reviews`
 * Creates a new review
 
-`PUT /api/products/:id/reviews/:id`
+`PUT /api/products/:id/reviews/:reviewId`
 * Edits a review
 
-`DELETE /api/products/:id/reviews/:id`
+`DELETE /api/products/:id/reviews/:reviewId`
 * Deletes a review
