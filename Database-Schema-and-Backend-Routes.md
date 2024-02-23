@@ -23,7 +23,7 @@
 `POST /api/auth/login`
 * Logs in a user
 
-`DELETE /api/auth/logout`
+`GET /api/auth/logout`
 * Logs out a user
 
 ### Product
