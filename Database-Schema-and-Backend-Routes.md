@@ -77,7 +77,7 @@
 `DELETE /api/bag/:itemId`
 * Removes an item
 
-`DELETE /api/bag/:itemId`
+`DELETE /api/bag/clear`
 * Clears the bag 
 
 ### Order
