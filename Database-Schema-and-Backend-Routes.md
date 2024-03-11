@@ -1,6 +1,6 @@
 # Database Schema
 
-<img width="1424" alt="Beauty-Buzz-Schema" src="https://github.com/nicolehuyen/Beauty-Buzz/assets/140116857/94570ca9-c0f4-40a4-9c7e-c14315f6b720">
+<img width="915" alt="BeautyBuzz-Database" src="https://github.com/nicolehuyen/Beauty-Buzz/assets/140116857/7395fee7-9881-4121-a147-a29575228aba">
 
 # Backend Routes
 
@@ -62,3 +62,37 @@
 
 `DELETE /api/products/:id/reviews/:reviewId`
 * Deletes a review
+
+### Shopping Bag
+
+`GET /api/bag/`
+* Returns all of the current user's shopping bag items
+
+`POST /api/bag/new`
+* Adds a new item
+
+`PUT /api/bag/:itemId`
+* Updates an item
+
+`DELETE /api/bag/:itemId`
+* Removes an item
+
+`DELETE /api/bag/:itemId`
+* Clears the bag 
+
+### Order
+
+`GET /api/orders/`
+* Returns all of the current user's orders
+
+`GET /api/orders/:orderId`
+* Returns one order
+
+`POST /api/orders/new`
+* Creates a new order
+
+`DELETE /api/orders/:orderId`
+* Deletes an order
+
+`GET /api/orders/:orderId/items`
+* Returns all the order items in an order
