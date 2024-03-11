@@ -81,3 +81,38 @@
     * I can click the 'Delete' button next to my review. 
   * When I'm on the delete modal:
     * I can click 'Delete' to permanently delete the review that I posted for the makeup product. 
+
+# Third Feature: Shopping Bag
+
+### Add Items
+* As a logged-in user, I want to be able to add products to my shopping bag.
+  * When I'm on the `/products/:id` page:
+    * I can click on the 'Add to Bag' button to add the product.
+
+### View Items
+* As a logged-in user, I want to be able to view all the products in my shopping bag.
+  * When I'm on the `/bag` page:
+    * I can view my shopping bag.
+
+### Update Items
+* As a logged-in user, I want to be able to change the quantity of the product in my shopping bag.
+  * When I'm on the `/bag` page:
+    * I can adjust the quantity of each product by clicking the dropdown select field. 
+
+### Remove Items
+* As a logged-in user, I want to be able to remove products from my shopping bag.
+  * When I'm on the `/bag` page: 
+    * I can remove products by clicking the 'Remove' button.
+
+# Bonus Feature: Past Orders
+
+### Create Orders
+* As a logged-in user, I want to be able to create an order when I make a purchase.
+  * When I'm on the `/bag` page: 
+    * I can create an order when I click on the 'Checkout' button.
+
+### View Orders
+* As a logged-in user, I want to be able to view all of my past orders.
+  * When I'm on the `/purchases` page:
+    * I can view all of my past orders.
+    * To view the order details of a specific order, I can click on the 'View Details' button on each order. 
